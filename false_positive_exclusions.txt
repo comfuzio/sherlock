@@ -1,20 +1,20 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerRank
 Hashnode
 Hubski
 Instapaper
 Linktree
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -27,12 +27,11 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Strava
 Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
-WordPress
 YandexMusic
 authorSTREAM
 dailykos
