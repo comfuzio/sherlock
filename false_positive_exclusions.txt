@@ -4,12 +4,13 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
 Championat
 Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
-F3.cool
+Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -20,7 +21,6 @@ Memrise
 ObservableHQ
 Odysee
 PCGamer
-Pornhub
 Rarible
 Realmeye
 Reddit
@@ -46,3 +46,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
